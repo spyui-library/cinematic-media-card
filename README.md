@@ -4,7 +4,9 @@ A hover-driven card that transitions from poster image to muted video.
 
 [Live Spy UI demo](https://spyui.online/components/cinematic-media-card)
 
-![Rendered neutral showcase](preview.png)
+![Rendered showcase — loaded poster](preview-loaded.png)
+
+![Rendered showcase — video playback on hover](preview-hover-loaded.png)
 
 ## Install
 
@@ -33,10 +35,14 @@ npm install framer-motion@15.0.4 lucide-react@1.97.0 clsx@2.1.1 tailwind-merge@3
 ```tsx
 import CinematicMediaCard from "@/components/ui/cinematic-media-card";
 
-export default function Example() { return <main className="grid min-h-screen place-items-center p-8"><CinematicMediaCard thumbnailSrc="/demo/poster.svg" videoSrc="/demo/neutral.mp4" title="Flow in motion" description="A neutral motion study." className="w-full max-w-2xl aspect-[16/10]" /></main>; }
+export default function Example() {
+  return <main className="grid min-h-screen place-items-center bg-zinc-100 p-8">
+    <CinematicMediaCard thumbnailSrc="/demo/cinematic-media-card/cinematic.svg" videoSrc="/demo/cinematic-media-card/neutral.mp4" title="Beyond the horizon" description="An original illustrated landscape slowly moves into view." className="w-full max-w-4xl aspect-[16/10]" />
+  </main>;
+}
 ```
 
-For the media demo, copy the included neutral `public/demo/` assets into your project or substitute your own authorized image/video URLs.
+Copy the included original `public/demo/` artwork and silent demo clip into your project, or substitute your own authorized image/video URLs.
 
 ## Props and behavior
 
