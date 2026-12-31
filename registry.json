@@ -1,0 +1,27 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "cinematic-media-card",
+  "homepage": "https://spyui.online/components/cinematic-media-card",
+  "items": [
+    {
+      "name": "cinematic-media-card",
+      "type": "registry:ui",
+      "title": "Cinematic Media Card",
+      "description": "A hover-driven card that transitions from poster image to muted video.",
+      "dependencies": [
+        "framer-motion@15.0.4",
+        "lucide-react@1.97.0",
+        "clsx@2.1.1",
+        "tailwind-merge@3.7.3"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/ui/cinematic-media-card.tsx",
+          "type": "registry:ui",
+          "target": "@ui/cinematic-media-card.tsx"
+        }
+      ]
+    }
+  ]
+}
